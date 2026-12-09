@@ -2,7 +2,10 @@
 
 ## Create a new session
 
-From a case page, select **Create session**.
+You can start a new session from a case page or from the dashboard:
+
+- **From a case page**: select **Create session**.
+- **From the dashboard or sessions list**: select **New Session**, then search for the client or dog under **Search client or dog** and choose an open case.
 
 The session opens in your organisation's **Default session form**. To use the
 other form for this session, change **Session form type** under **Session
