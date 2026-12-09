@@ -41,7 +41,33 @@ To edit or remove a block, select the blocked slot on the calendar, update the d
 
 ### Appointment details
 
-Selecting an appointment opens a drawer with appointment details, linked client and dog information, and payment status.
+Selecting an appointment opens a drawer with its details and three tabs:
+
+- **Session**: the appointment's session notes, with links to the **Client
+  record** and **Dog record**.
+- **Payment**: the online payment, if there is one.
+- **Activity**: the booking history, such as when it was booked, paid or
+  cancelled, and the emails sent to the owner.
+
+The drawer opens on **Session**, or on **Payment** when a refund is due.
+
+On the calendar, appointments are marked **Notes written** or, once the
+appointment has started, **Notes due**.
+
+### Write session notes for an appointment
+
+1. Select the appointment on the calendar.
+2. On the **Session** tab, select **Write session notes**. The notes are added
+   as the next session in the dog's current treatment record.
+3. Write the notes and save. The session date comes from the appointment.
+
+If the dog has no current treatment record, select **Start treatment record**
+first. Once the notes are written, the tab shows **View session notes**.
+
+If you move the appointment, its linked notes move to the new date. To change
+the date of linked notes, move the appointment in the calendar.
+
+Owners, admins and practitioners can write notes from an appointment.
 
 ## Booking requests
 
