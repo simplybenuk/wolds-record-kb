@@ -163,12 +163,54 @@ Control booking constraints under **Settings → Booking rules**:
 
 ### Payments
 
-/// note | Test mode
-Client payments through Stripe Connect are in test mode and currently limited to test organisations during the beta.
-///
+Online payments are available to selected practices in the Calendar beta.
+If you don't see **Payments** in Calendar settings, contact
+[support@woldsrecord.com](mailto:support@woldsrecord.com) to ask about access.
 
-Under **Settings → Payments**, practice owners and admins can connect a Stripe account to take payments for bookings:
+Clients can pay the full price online after you accept their booking request.
+You can still take cash or bank transfer as usual. This feature doesn't take
+in-person card payments.
 
-- Connect a Stripe account via Stripe-hosted onboarding.
-- Choose whether priced services require online payment when requests are accepted.
-- Track payment statuses across appointments: **Payment due**, **Payment processing**, **Paid**, **Not required**, **Refund due**, and **Refunded**. **Payment processing** shows while a delayed payment method, such as Bacs Direct Debit, clears.
+#### Set up Stripe
+
+1. As a practice owner or admin, open **Calendar → Settings → Payments**.
+2. Select **Set up payments with Stripe** and follow Stripe's prompts for your
+   business and bank details. Start from Wolds Record: Stripe creates a
+   separate account for your practice's Wolds Record payments. If you already
+   use Stripe, you can sign in during setup to reuse your details.
+3. Return to Wolds Record and check that the status is **Connected**. If Stripe
+   needs more information, select **Continue setup**. Enter verification
+   details in Stripe, not by email.
+
+See [Stripe's account verification guide](https://support.stripe.com/questions/what-do-i-need-to-do-to-verify-my-stripe-account?locale=en-GB)
+if Stripe asks for documents. Before asking a client to pay, update your
+practice's privacy notice to say you use Stripe for online payments.
+
+#### Take your first online payment
+
+1. Under **Calendar → Settings → Services**, set a price of at least £0.30
+   for the service you want to try.
+2. In **Payments**, turn on **Require full payment for services with a price**.
+   This makes online payment the default when you accept eligible requests
+   for priced services. You can turn it off for each request before accepting.
+3. Ask a client who's happy to pay in advance to request the service through
+   your public booking page. In **Calendar → Requests**, review the request,
+   leave **Ask [client name] to pay [amount] online** ticked, then accept it.
+   Untick it for clients paying another way.
+4. The client opens the link in their booking confirmation email and selects
+   **Pay** to pay through Stripe. Check the appointment in **Schedule**.
+   **Payment due** means the client still needs to pay. **Payment processing**
+   means a payment is still clearing. **Paid** means payment has gone through.
+
+If you're only trying one booking, you can turn the setting off again after
+accepting that request. This doesn't remove the payment already requested.
+
+#### Check payouts or issue a refund
+
+Use **Open Stripe Dashboard** in **Payments** to check payouts. **Paid** in
+Wolds Record doesn't mean the money has reached your bank yet. See
+[Stripe's first payout guide](https://support.stripe.com/questions/waiting-on-your-first-stripe-payout-what-you-need-to-know?locale=en-GB).
+
+If Wolds Record shows **Refund due**, issue the refund in the connected
+account's Stripe Dashboard. Wolds Record shows **Refunded** once Stripe reports
+it. An appointment that doesn't need online payment shows **Not required**.
