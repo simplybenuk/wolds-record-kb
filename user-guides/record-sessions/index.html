@@ -691,6 +691,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#notes-for-a-calendar-appointment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notes for a calendar appointment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#required" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -744,6 +755,28 @@
     <span class="md-ellipsis">
       
         Session workspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copy-from-the-last-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copy from the last session
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Delete a session
       
     </span>
   </a>
@@ -956,6 +989,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#notes-for-a-calendar-appointment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notes for a calendar appointment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#required" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1016,6 +1060,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#copy-from-the-last-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copy from the last session
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Delete a session
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#save-behavior" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1053,14 +1119,34 @@
 <li><strong>From a case page</strong>: select <strong>Create session</strong>.</li>
 <li><strong>From the dashboard or sessions list</strong>: select <strong>New Session</strong>, then search for the client or dog under <strong>Search client or dog</strong> and choose an open case.</li>
 </ul>
-<p>The session opens in your organisation's <strong>Default session form</strong>. To use the
-other form for this session, change <strong>Session form type</strong> under <strong>Session
-details</strong> before you save. If you have entered notes in fields the other form
-does not use, the app asks <strong>Switch session form?</strong>, because those fields are
-cleared. Select <strong>Switch form</strong> to continue or <strong>Keep current form</strong> to stay.</p>
-<p>New organisations default to <strong>Brief session note</strong>. Owners and admins can
-change the default in
-<a href="../organisation-settings-and-export/#organisation-settings">Organisation settings</a>.</p>
+<p>The session opens in your <strong>Default session form</strong> from
+<a href="../manage-profile/#choose-your-default-session-form">Personal settings</a>. If you
+have not chosen one, it uses your organisation's default. New organisations
+start with <strong>Brief session note</strong>.</p>
+<p>To use another form for this session, change <strong>Session form type</strong> under
+<strong>Session details</strong> before you save. If you have entered notes in fields the
+other form does not use, the app asks <strong>Switch session form?</strong>, because those
+fields are cleared. Select <strong>Switch form</strong> to continue or <strong>Keep current
+form</strong> to stay.</p>
+<div class="admonition note">
+<p class="admonition-title">Beta</p>
+<p>Organisations with beta access can also choose <strong>Massage session note</strong>, for
+canine massage. Its sections are <strong>Gait</strong>, <strong>Postural analysis</strong>,
+<strong>Palpation</strong>, <strong>Findings and techniques</strong>, <strong>Treatment plan</strong> and <strong>Adverse
+reactions</strong>. You can set it as your default session form in Personal
+settings.</p>
+</div>
+<h3 id="notes-for-a-calendar-appointment">Notes for a calendar appointment<a class="headerlink" href="#notes-for-a-calendar-appointment" title="Permanent link">&para;</a></h3>
+<p>If your organisation uses <a href="../calendar/">Calendar (beta)</a>, you can write notes
+for an appointment from the calendar. See
+<a href="../calendar/#write-session-notes-for-an-appointment">Write session notes for an appointment</a>.</p>
+<p>With Calendar, when you start a session without an appointment, saving it
+adds an appointment to your calendar at the session's date and time. If your
+practice has services, choose a <strong>Service</strong> to set the appointment's length.
+Without services, the appointment lasts one hour. If the dog already has an
+appointment at that time, the app asks <strong>Attach to the appointment at this
+time?</strong> Select <strong>Attach and save</strong> to link the notes to it, or <strong>Change the
+time</strong> to create a separate appointment.</p>
 <h3 id="required">Required<a class="headerlink" href="#required" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Session date/time</strong></li>
@@ -1092,7 +1178,33 @@ change the default in
   therapy plan</li>
 </ul>
 <h2 id="session-workspace">Session workspace<a class="headerlink" href="#session-workspace" title="Permanent link">&para;</a></h2>
-<p>The session editor includes a context rail to keep case/dog/client context visible while writing notes.</p>
+<p>The session editor includes a <strong>Session context</strong> panel to keep case, dog and
+client context visible while writing notes.</p>
+<h2 id="copy-from-the-last-session">Copy from the last session<a class="headerlink" href="#copy-from-the-last-session" title="Permanent link">&para;</a></h2>
+<p>When the treatment record has an earlier session, a <strong>Last session</strong> line
+appears above the note sections. Every session form has it, including the
+Brief session note.</p>
+<ol>
+<li>Select <strong>View or copy notes</strong>. The <strong>Last session</strong> tab of the session
+   context panel opens.</li>
+<li>Find the section you want and select <strong>Copy to this session</strong>.</li>
+<li>To reverse a copy, select <strong>Undo</strong>.</li>
+<li>Edit what has changed since the last session.</li>
+</ol>
+<p>A copied section is marked <strong>From session</strong> with the session number and
+<strong>review</strong> until you edit it. If part of a section is already in this
+session, only what is missing is copied. Select <strong>Copy again</strong> to copy the
+whole section. <strong>Full session record</strong> shows everything recorded in the last
+session.</p>
+<h2 id="delete-a-session">Delete a session<a class="headerlink" href="#delete-a-session" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Open the session and select <strong>Delete session</strong>.</li>
+<li>If the notes are for a calendar appointment, choose <strong>Keep the
+   appointment</strong> or <strong>Remove the appointment and free the time</strong>. An
+   appointment that was booked online or has an online payment stays in the
+   calendar. To cancel it, use the calendar.</li>
+<li>Select <strong>Delete session</strong> to confirm.</li>
+</ol>
 <h2 id="save-behavior">Save behavior<a class="headerlink" href="#save-behavior" title="Permanent link">&para;</a></h2>
 <p>Select <strong>Save</strong> to save the session. If required fields are missing, inline errors are shown before save completes.</p>
 
