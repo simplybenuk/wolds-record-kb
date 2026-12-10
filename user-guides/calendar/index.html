@@ -949,6 +949,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Payments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set-up-stripe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up Stripe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#take-your-first-online-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Take your first online payment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-payouts-or-issue-a-refund" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check payouts or issue a refund
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
       </ul>
@@ -1241,6 +1280,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Payments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set-up-stripe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up Stripe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#take-your-first-online-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Take your first online payment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-payouts-or-issue-a-refund" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check payouts or issue a refund
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
       </ul>
@@ -1407,16 +1485,64 @@ stays as it was.</p>
 <li><strong>Cancellation policy</strong>: terms shown to owners before they submit a booking request.</li>
 </ul>
 <h3 id="payments">Payments<a class="headerlink" href="#payments" title="Permanent link">&para;</a></h3>
-<div class="admonition note">
-<p class="admonition-title">Test mode</p>
-<p>Client payments through Stripe Connect are in test mode and currently limited to test organisations during the beta.</p>
-</div>
-<p>Under <strong>Settings → Payments</strong>, practice owners and admins can connect a Stripe account to take payments for bookings:</p>
-<ul>
-<li>Connect a Stripe account via Stripe-hosted onboarding.</li>
-<li>Choose whether priced services require online payment when requests are accepted.</li>
-<li>Track payment statuses across appointments: <strong>Payment due</strong>, <strong>Payment processing</strong>, <strong>Paid</strong>, <strong>Not required</strong>, <strong>Refund due</strong>, and <strong>Refunded</strong>. <strong>Payment processing</strong> shows while a delayed payment method, such as Bacs Direct Debit, clears.</li>
+<p>Online payments are available to selected practices in the Calendar beta.
+If you don't see <strong>Payments</strong> in Calendar settings, contact
+<a href="mailto:support@woldsrecord.com">support@woldsrecord.com</a> to ask about access.</p>
+<p>Clients can pay the full price online after you accept their booking request.
+You can still take cash or bank transfer as usual. This feature doesn't take
+in-person card payments.</p>
+<h4 id="set-up-stripe">Set up Stripe<a class="headerlink" href="#set-up-stripe" title="Permanent link">&para;</a></h4>
+<ol>
+<li>As a practice owner or admin, open <strong>Calendar → Settings → Payments</strong>.</li>
+<li>Select <strong>Set up payments with Stripe</strong>. Start from Wolds Record: Stripe
+   creates a separate account for your practice's Wolds Record payments. If
+   you already use Stripe, you can sign in during setup to reuse your details.</li>
+<li>Complete Stripe's onboarding. It has several screens, and the exact steps
+   depend on how your practice is set up:<ul>
+<li>Enter your business type and practice details. Stripe may ask a
+  registered company for additional information about its owners or directors.</li>
+<li>Enter your personal details so Stripe can verify your identity. If it
+  can't verify you automatically, it may ask for a photo of a valid
+  government-issued ID or other documents.</li>
+<li>Add the bank account where you want payouts to go. Stripe may also ask
+  you to prove you own that account.</li>
+<li>Review and submit your details in Stripe. Upload any documents there;
+  don't email them to Wolds Record.</li>
 </ul>
+</li>
+<li>Return to Wolds Record and check that the status is <strong>Connected</strong> before
+   asking a client to pay. If Stripe needs more information, select
+   <strong>Continue setup</strong> and follow its prompts.</li>
+</ol>
+<p>See <a href="https://support.stripe.com/questions/what-do-i-need-to-do-to-verify-my-stripe-account?locale=en-GB">Stripe's account verification guide</a>
+and <a href="https://support.stripe.com/questions/verify-your-bank-account-ownership?locale=en-GB">Stripe's bank account verification guide</a>
+for more on what you may be asked to provide. Before asking a client to pay,
+update your practice's privacy notice to say you use Stripe for online payments.</p>
+<h4 id="take-your-first-online-payment">Take your first online payment<a class="headerlink" href="#take-your-first-online-payment" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Under <strong>Calendar → Settings → Services</strong>, set a price of at least £0.30
+   for the service you want to try.</li>
+<li>In <strong>Payments</strong>, turn on <strong>Require full payment for services with a price</strong>.
+   This makes online payment the default when you accept eligible requests
+   for priced services. You can turn it off for each request before accepting.</li>
+<li>Ask a client who's happy to pay in advance to request the service through
+   your public booking page. In <strong>Calendar → Requests</strong>, review the request,
+   leave <strong>Ask [client name] to pay [amount] online</strong> ticked, then accept it.
+   Untick it for clients paying another way.</li>
+<li>The client opens the link in their booking confirmation email and selects
+   <strong>Pay</strong> to pay through Stripe. Check the appointment in <strong>Schedule</strong>.
+   <strong>Payment due</strong> means the client still needs to pay. <strong>Payment processing</strong>
+   means a payment is still clearing. <strong>Paid</strong> means payment has gone through.</li>
+</ol>
+<p>If you're only trying one booking, you can turn the setting off again after
+accepting that request. This doesn't remove the payment already requested.</p>
+<h4 id="check-payouts-or-issue-a-refund">Check payouts or issue a refund<a class="headerlink" href="#check-payouts-or-issue-a-refund" title="Permanent link">&para;</a></h4>
+<p>Use <strong>Open Stripe Dashboard</strong> in <strong>Payments</strong> to check payouts. <strong>Paid</strong> in
+Wolds Record doesn't mean the money has reached your bank yet. See
+<a href="https://support.stripe.com/questions/waiting-on-your-first-stripe-payout-what-you-need-to-know?locale=en-GB">Stripe's first payout guide</a>.</p>
+<p>If Wolds Record shows <strong>Refund due</strong>, issue the refund in the connected
+account's Stripe Dashboard. Wolds Record shows <strong>Refunded</strong> once Stripe reports
+it. An appointment that doesn't need online payment shows <strong>Not required</strong>.</p>
 
 
 
