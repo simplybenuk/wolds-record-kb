@@ -174,17 +174,28 @@ in-person card payments.
 #### Set up Stripe
 
 1. As a practice owner or admin, open **Calendar → Settings → Payments**.
-2. Select **Set up payments with Stripe** and follow Stripe's prompts for your
-   business and bank details. Start from Wolds Record: Stripe creates a
-   separate account for your practice's Wolds Record payments. If you already
-   use Stripe, you can sign in during setup to reuse your details.
-3. Return to Wolds Record and check that the status is **Connected**. If Stripe
-   needs more information, select **Continue setup**. Enter verification
-   details in Stripe, not by email.
+2. Select **Set up payments with Stripe**. Start from Wolds Record: Stripe
+   creates a separate account for your practice's Wolds Record payments. If
+   you already use Stripe, you can sign in during setup to reuse your details.
+3. Complete Stripe's onboarding. It has several screens, and the exact steps
+   depend on how your practice is set up:
+    - Enter your business type and practice details. Stripe may ask a
+      registered company for additional information about its owners or directors.
+    - Enter your personal details so Stripe can verify your identity. If it
+      can't verify you automatically, it may ask for a photo of a valid
+      government-issued ID or other documents.
+    - Add the bank account where you want payouts to go. Stripe may also ask
+      you to prove you own that account.
+    - Review and submit your details in Stripe. Upload any documents there;
+      don't email them to Wolds Record.
+4. Return to Wolds Record and check that the status is **Connected** before
+   asking a client to pay. If Stripe needs more information, select
+   **Continue setup** and follow its prompts.
 
 See [Stripe's account verification guide](https://support.stripe.com/questions/what-do-i-need-to-do-to-verify-my-stripe-account?locale=en-GB)
-if Stripe asks for documents. Before asking a client to pay, update your
-practice's privacy notice to say you use Stripe for online payments.
+and [Stripe's bank account verification guide](https://support.stripe.com/questions/verify-your-bank-account-ownership?locale=en-GB)
+for more on what you may be asked to provide. Before asking a client to pay,
+update your practice's privacy notice to say you use Stripe for online payments.
 
 #### Take your first online payment
 
