@@ -38,7 +38,8 @@ tabs:
   up. Once setup is complete, it shows recent sessions and the consent status.
 - **Sessions**: the sessions in the current treatment record.
 - **Forms**: owner consent and the veterinary declaration, with completed
-  forms, and the practice information and terms shown to the owner.
+  forms, and the practice information and terms shown to the owner. It also
+  lists forms from earlier treatment records.
 - **Details**: treatment details, external resources, the dog summary and
   previous treatment records.
 
@@ -95,6 +96,24 @@ completed online forms stay on file.
 When an owner or vet practice has completed an online form, select **View
 completed form** next to it. The vet declaration shows the wording as it was
 signed.
+
+### Find forms from earlier treatment records
+
+On the dog's **Forms** tab, **Forms from earlier treatment records** lists
+each earlier treatment record with its dates. For each record it shows the
+status of **Owner consent** and the **Veterinary declaration**, for example
+**Not recorded** or **Not needed**.
+
+- Select **View completed form** to read a form completed online.
+- Select **Open record** to go to that treatment record.
+
+Each form belongs to the treatment record it was completed for.
+
+### Check form status from the client page
+
+On a client's page, the dogs table shows a **Forms** column with the status
+of each dog's current treatment record forms. Select **View forms** to open
+the dog's **Forms** tab, or select the dog's name to open its record.
 
 ## Edit a dog
 
