@@ -99,7 +99,7 @@ link was issued, and a signed form keeps the wording the signer saw.
 
 ## Beta access
 
-Owners and admins can switch beta access on or off in the **Beta access** area. The change saves straight away and applies to everyone in the organisation. Turning it off asks for confirmation first, because Calendar and public booking links stop working until it is turned back on. Booking data is kept. See [Calendar (beta)](calendar.md) for full diary and booking guidance.
+Owners and admins can switch beta access on or off in the **Beta access** area. The change saves straight away and applies to everyone in the organisation. Beta includes Calendar and the session note templates in testing. Turning it off asks for confirmation first, because Calendar and public booking links stop working until it is turned back on, and beta session note templates no longer appear when choosing a session form. Booking data, saved notes and drafts are kept. See [Calendar (beta)](calendar.md) for full diary and booking guidance.
 
 ## Billing
 

@@ -19,11 +19,19 @@ fields are cleared. Select **Switch form** to continue or **Keep current
 form** to stay.
 
 /// note | Beta
-Organisations with beta access can also choose **Massage session note**, for
-canine massage. Its sections are **Gait**, **Postural analysis**,
-**Palpation**, **Findings and techniques**, **Treatment plan** and **Adverse
-reactions**. You can set it as your default session form in Personal
-settings.
+Organisations with beta access can also choose these session notes:
+
+- **Massage session note**, for canine massage. Its sections are **Gait**,
+  **Postural analysis**, **Palpation**, **Findings and techniques**,
+  **Treatment plan** and **Adverse reactions**.
+- **Hydrotherapy session note**, for pool and underwater treadmill sessions.
+  Its sections are **Hydrotherapy session**, **Underwater treadmill**,
+  **Pool**, **What you did**, **Response or observations** and **Plan for
+  next session**.
+
+You can set either as your default session form in Personal settings. If
+beta access is turned off, they no longer appear in the session form picker
+or the **Default session form** setting. Saved notes and drafts stay usable.
 ///
 
 ### Notes for a calendar appointment
