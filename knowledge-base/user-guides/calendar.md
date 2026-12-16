@@ -45,7 +45,8 @@ Selecting an appointment opens a drawer with its details and three tabs:
 
 - **Session**: the appointment's session notes, with links to the **Client
   record** and **Dog record**.
-- **Payment**: the online payment, if there is one.
+- **Payment**: the online payment, if there is one, and any
+  [payment taken outside Wolds Record](#record-a-payment-taken-outside-wolds-record).
 - **Activity**: the booking history, such as when it was booked, paid or
   cancelled, and the emails sent to the owner.
 
@@ -68,6 +69,35 @@ If you move the appointment, its linked notes move to the new date. To change
 the date of linked notes, move the appointment in the calendar.
 
 Owners, admins and practitioners can write notes from an appointment.
+
+### Record a payment taken outside Wolds Record
+
+If a client pays by cash, bank transfer or a card machine that isn't part of
+Wolds Record, you can record it on the appointment. You don't need online
+payments set up to do this.
+
+1. Select the appointment on the calendar and open the **Payment** tab.
+2. Under **Payment taken separately**, select **Mark as paid**.
+3. Enter the **Amount received (£)**, from £0.01 to £10,000.
+4. Choose the **Payment method**: **Cash**, **Bank transfer** or **Card taken
+   separately**.
+5. Select **Save payment**.
+
+The tab then shows **Paid manually** with the amount and method. To change
+it, select **Edit payment**. To delete the record, select **Remove payment**,
+then **Confirm removal**. Removing a record doesn't refund the client.
+Wolds Record keeps a private history of each change, with who made it and
+when.
+
+You can't record a payment once an online payment for the appointment has
+gone through or is processing. If an online payment is still due, the tab
+warns **Online payment is still due**: recording a payment leaves the online
+payment link active, so the client can still pay it.
+
+Owners, admins and practitioners can record payments.
+
+If the tab shows **Online payment not checked**, select **Try again**. You can
+record a payment once the online payment has been checked.
 
 ## Booking requests
 
@@ -169,7 +199,8 @@ If you don't see **Payments** in Calendar settings, contact
 
 Clients can pay the full price online after you accept their booking request.
 You can still take cash or bank transfer as usual. This feature doesn't take
-in-person card payments.
+in-person card payments. To note a payment you took another way, see
+[Record a payment taken outside Wolds Record](#record-a-payment-taken-outside-wolds-record).
 
 #### Set up Stripe
 
