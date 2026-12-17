@@ -691,6 +691,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#change-the-session-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the session form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#notes-for-a-calendar-appointment" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -989,6 +1000,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#change-the-session-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the session form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#notes-for-a-calendar-appointment" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1123,11 +1145,24 @@
 <a href="../manage-profile/#choose-your-default-session-form">Personal settings</a>. If you
 have not chosen one, it uses your organisation's default. New organisations
 start with <strong>Brief session note</strong>.</p>
-<p>To use another form for this session, change <strong>Session form type</strong> under
-<strong>Session details</strong> before you save. If you have entered notes in fields the
-other form does not use, the app asks <strong>Switch session form?</strong>, because those
-fields are cleared. Select <strong>Switch form</strong> to continue or <strong>Keep current
-form</strong> to stay.</p>
+<h3 id="change-the-session-form">Change the session form<a class="headerlink" href="#change-the-session-form" title="Permanent link">&para;</a></h3>
+<p>To use another form for a new session, change it before you save. Changing
+forms keeps your draft.</p>
+<ol>
+<li>Under <strong>Session details</strong>, next to <strong>Session form</strong>, select <strong>Change</strong>.</li>
+<li>In <strong>Choose a session form</strong>, pick a form under <strong>Session form type</strong>. To
+   find one, type in <strong>Search forms or fields</strong>. <strong>Form preview</strong> lists the
+   form's sections and fields. Previewing doesn't change your notes.</li>
+<li>Select <strong>Switch form</strong>, or <strong>Keep current form</strong> to stay.</li>
+</ol>
+<p>Answers that fit the new form carry over. Answers that don't fit stay in your
+draft only: before you switch, the dialog says how many, and you can open the
+list to see them. After the switch, the note says how many answers are kept
+in your draft only. Select <strong>Review answers</strong> to see them. Switch back to the
+original form to edit them.</p>
+<p>If you save while answers are kept in your draft, the app asks <strong>Save without
+these answers?</strong> Select <strong>Back to draft</strong> to keep them, or <strong>Save without
+these answers</strong> to save and discard them.</p>
 <div class="admonition note">
 <p class="admonition-title">Beta</p>
 <p>Organisations with beta access can also choose these session notes:</p>
@@ -1186,24 +1221,37 @@ time</strong> to create a separate appointment.</p>
   therapy plan</li>
 </ul>
 <h2 id="session-workspace">Session workspace<a class="headerlink" href="#session-workspace" title="Permanent link">&para;</a></h2>
-<p>The session editor includes a <strong>Session context</strong> panel to keep case, dog and
-client context visible while writing notes.</p>
+<p>Session, treatment record and vet report pages start with a heading for the
+dog: its name, then breed, sex, age, owner and vet.</p>
+<p>On session and vet report pages, shortcuts under the heading open the
+<strong>Session context</strong> panel, which keeps case, dog and client context visible
+while you write notes. Each shortcut opens one tab of the panel, for example <strong>Last session</strong> with its date,
+<strong>Case</strong>, <strong>Files</strong>, <strong>Dog owner</strong> and <strong>Vet</strong>, or <strong>Last vet report</strong>. On a
+phone the shortcuts show as a row of icons. When you scroll down, a slim bar
+with the dog's name and a <strong>Details</strong> button stays at the top of the page.</p>
 <h2 id="copy-from-the-last-session">Copy from the last session<a class="headerlink" href="#copy-from-the-last-session" title="Permanent link">&para;</a></h2>
 <p>When the treatment record has an earlier session, a <strong>Last session</strong> line
 appears above the note sections. Every session form has it, including the
 Brief session note.</p>
 <ol>
 <li>Select <strong>View or copy notes</strong>. The <strong>Last session</strong> tab of the session
-   context panel opens.</li>
-<li>Find the section you want and select <strong>Copy to this session</strong>.</li>
+   context panel opens. It shows the earlier note in its original form and
+   layout.</li>
+<li>Find what you want to copy:<ul>
+<li>Where the field matches one in this session, select <strong>Copy to this
+  session</strong>, or <strong>Copy to</strong> followed by the matching field or section.</li>
+<li>For other written answers, choose a destination under <strong>Copy to…</strong>,
+  then select <strong>Copy to selected field</strong>.</li>
+<li>Answers marked <strong>Reference only</strong> can't be copied.</li>
+</ul>
+</li>
 <li>To reverse a copy, select <strong>Undo</strong>.</li>
 <li>Edit what has changed since the last session.</li>
 </ol>
 <p>A copied section is marked <strong>From session</strong> with the session number and
 <strong>review</strong> until you edit it. If part of a section is already in this
 session, only what is missing is copied. Select <strong>Copy again</strong> to copy the
-whole section. <strong>Full session record</strong> shows everything recorded in the last
-session.</p>
+whole section. <strong>View session</strong> opens the full earlier session.</p>
 <h2 id="delete-a-session">Delete a session<a class="headerlink" href="#delete-a-session" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open the session and select <strong>Delete session</strong>.</li>
