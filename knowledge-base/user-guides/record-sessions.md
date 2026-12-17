@@ -12,11 +12,26 @@ The session opens in your **Default session form** from
 have not chosen one, it uses your organisation's default. New organisations
 start with **Brief session note**.
 
-To use another form for this session, change **Session form type** under
-**Session details** before you save. If you have entered notes in fields the
-other form does not use, the app asks **Switch session form?**, because those
-fields are cleared. Select **Switch form** to continue or **Keep current
-form** to stay.
+### Change the session form
+
+To use another form for a new session, change it before you save. Changing
+forms keeps your draft.
+
+1. Under **Session details**, next to **Session form**, select **Change**.
+2. In **Choose a session form**, pick a form under **Session form type**. To
+   find one, type in **Search forms or fields**. **Form preview** lists the
+   form's sections and fields. Previewing doesn't change your notes.
+3. Select **Switch form**, or **Keep current form** to stay.
+
+Answers that fit the new form carry over. Answers that don't fit stay in your
+draft only: before you switch, the dialog says how many, and you can open the
+list to see them. After the switch, the note says how many answers are kept
+in your draft only. Select **Review answers** to see them. Switch back to the
+original form to edit them.
+
+If you save while answers are kept in your draft, the app asks **Save without
+these answers?** Select **Back to draft** to keep them, or **Save without
+these answers** to save and discard them.
 
 /// note | Beta
 Organisations with beta access can also choose these session notes:
@@ -80,8 +95,15 @@ time** to create a separate appointment.
 
 ## Session workspace
 
-The session editor includes a **Session context** panel to keep case, dog and
-client context visible while writing notes.
+Session, treatment record and vet report pages start with a heading for the
+dog: its name, then breed, sex, age, owner and vet.
+
+On session and vet report pages, shortcuts under the heading open the
+**Session context** panel, which keeps case, dog and client context visible
+while you write notes. Each shortcut opens one tab of the panel, for example **Last session** with its date,
+**Case**, **Files**, **Dog owner** and **Vet**, or **Last vet report**. On a
+phone the shortcuts show as a row of icons. When you scroll down, a slim bar
+with the dog's name and a **Details** button stays at the top of the page.
 
 ## Copy from the last session
 
@@ -90,16 +112,21 @@ appears above the note sections. Every session form has it, including the
 Brief session note.
 
 1. Select **View or copy notes**. The **Last session** tab of the session
-   context panel opens.
-2. Find the section you want and select **Copy to this session**.
+   context panel opens. It shows the earlier note in its original form and
+   layout.
+2. Find what you want to copy:
+    - Where the field matches one in this session, select **Copy to this
+      session**, or **Copy to** followed by the matching field or section.
+    - For other written answers, choose a destination under **Copy to…**,
+      then select **Copy to selected field**.
+    - Answers marked **Reference only** can't be copied.
 3. To reverse a copy, select **Undo**.
 4. Edit what has changed since the last session.
 
 A copied section is marked **From session** with the session number and
 **review** until you edit it. If part of a section is already in this
 session, only what is missing is copied. Select **Copy again** to copy the
-whole section. **Full session record** shows everything recorded in the last
-session.
+whole section. **View session** opens the full earlier session.
 
 ## Delete a session
 

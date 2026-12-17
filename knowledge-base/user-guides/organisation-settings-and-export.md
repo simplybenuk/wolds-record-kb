@@ -20,6 +20,10 @@ details**, which opens that section on its own page. Change the fields, then
 select **Save changes**, or **Discard** to leave without saving. Saving
 returns you to the area.
 
+The fields can't be edited until the settings have loaded. If they don't
+load, the page shows **Organisation settings not loaded**. Select **Try
+again**.
+
 Other members see a **Read only** badge on each section. If a member opens an
 edit link, they see the section read-only with **Only owners and admins can
 change this**.
@@ -163,4 +167,7 @@ Exports include:
 - Cases
 - Sessions
 
-If export cannot start, an error message is shown and you can retry.
+If the export can't be prepared, the page shows **Unable to prepare export**
+and you can select **Retry export**. Wolds Record never gives you an export
+with records missing: if it can't read every record, the export fails
+instead.
